@@ -1,0 +1,257 @@
+{
+  "auto_link_precision": 1.0,
+  "auto_links": 245,
+  "impact_by_issue": {
+    "KI-001": {
+      "population": 222,
+      "precision": 1.0,
+      "recall": 1.0,
+      "truth": 222
+    },
+    "KI-002": {
+      "population": 174,
+      "precision": 1.0,
+      "recall": 1.0,
+      "truth": 174
+    },
+    "KI-003": {
+      "population": 217,
+      "precision": 1.0,
+      "recall": 1.0,
+      "truth": 217
+    },
+    "KI-004": {
+      "population": 221,
+      "precision": 1.0,
+      "recall": 1.0,
+      "truth": 221
+    },
+    "KI-005": {
+      "population": 213,
+      "precision": 1.0,
+      "recall": 1.0,
+      "truth": 213
+    },
+    "KI-006": {
+      "population": 224,
+      "precision": 1.0,
+      "recall": 1.0,
+      "truth": 224
+    },
+    "KI-007": {
+      "population": 222,
+      "precision": 1.0,
+      "recall": 1.0,
+      "truth": 222
+    }
+  },
+  "known_linked_to_right_issue": 0.996,
+  "known_vs_unknown_accuracy": 0.9976,
+  "lookalike_flag_precision": 0.5714,
+  "lookalike_flags": 63,
+  "model": {
+    "threshold": 0.33,
+    "train_exceptions": 402,
+    "validation_balanced_accuracy": 0.998,
+    "validation_ece": 0.023,
+    "validation_exceptions": 237,
+    "validation_top1_accuracy": 1.0
+  },
+  "new_batch": {
+    "exceptions": 414,
+    "truly_known": 252,
+    "truly_unknown": 162
+  },
+  "queue": {
+    "groups": [
+      {
+        "candidate_id": "CAND-01",
+        "exception_count": 38,
+        "families": {
+          "UNK-2": 38
+        },
+        "inferred_code": "RX-180",
+        "lookalike_issue_id": null,
+        "majority_family": "UNK-2",
+        "majority_share": 1.0,
+        "source_system": "IR-CEDAR"
+      },
+      {
+        "candidate_id": "CAND-02",
+        "exception_count": 36,
+        "families": {
+          "UNK-1": 36
+        },
+        "inferred_code": "RX-110",
+        "lookalike_issue_id": "KI-001",
+        "majority_family": "UNK-1",
+        "majority_share": 1.0,
+        "source_system": "CR-FJORD"
+      },
+      {
+        "candidate_id": "CAND-03",
+        "exception_count": 31,
+        "families": {
+          "UNK-3": 31
+        },
+        "inferred_code": "RX-190",
+        "lookalike_issue_id": null,
+        "majority_family": "UNK-3",
+        "majority_share": 1.0,
+        "source_system": "CO-JUNO"
+      },
+      {
+        "candidate_id": "CAND-04",
+        "exception_count": 31,
+        "families": {
+          "UNK-4": 31
+        },
+        "inferred_code": "RX-195",
+        "lookalike_issue_id": null,
+        "majority_family": "UNK-4",
+        "majority_share": 1.0,
+        "source_system": "FX-HARBOR"
+      },
+      {
+        "candidate_id": "CAND-05",
+        "exception_count": 13,
+        "families": {
+          "UNK-3": 13
+        },
+        "inferred_code": "RX-190",
+        "lookalike_issue_id": "KI-004",
+        "majority_family": "UNK-3",
+        "majority_share": 1.0,
+        "source_system": "CO-JUNO"
+      },
+      {
+        "candidate_id": "CAND-06",
+        "exception_count": 5,
+        "families": {
+          "UNK-1": 5
+        },
+        "inferred_code": "RX-000",
+        "lookalike_issue_id": "KI-007",
+        "majority_family": "UNK-1",
+        "majority_share": 1.0,
+        "source_system": "CR-FJORD"
+      },
+      {
+        "candidate_id": "CAND-07",
+        "exception_count": 5,
+        "families": {
+          "KI-005": 1,
+          "UNK-2": 4
+        },
+        "inferred_code": "RX-000",
+        "lookalike_issue_id": "KI-007",
+        "majority_family": "UNK-2",
+        "majority_share": 0.8,
+        "source_system": "IR-CEDAR"
+      },
+      {
+        "candidate_id": "CAND-08",
+        "exception_count": 2,
+        "families": {
+          "UNK-2": 2
+        },
+        "inferred_code": "RX-180",
+        "lookalike_issue_id": "KI-002",
+        "majority_family": "UNK-2",
+        "majority_share": 1.0,
+        "source_system": "IR-CEDAR"
+      },
+      {
+        "candidate_id": "CAND-09",
+        "exception_count": 1,
+        "families": {
+          "UNK-1": 1
+        },
+        "inferred_code": "RX-000",
+        "lookalike_issue_id": "KI-004",
+        "majority_family": "UNK-1",
+        "majority_share": 1.0,
+        "source_system": "CR-FJORD"
+      },
+      {
+        "candidate_id": "CAND-10",
+        "exception_count": 1,
+        "families": {
+          "UNK-4": 1
+        },
+        "inferred_code": "RX-000",
+        "lookalike_issue_id": "KI-007",
+        "majority_family": "UNK-4",
+        "majority_share": 1.0,
+        "source_system": "FX-HARBOR"
+      }
+    ],
+    "min_group_size": 5,
+    "surfaced_families": [
+      "UNK-1",
+      "UNK-2",
+      "UNK-3",
+      "UNK-4"
+    ],
+    "unknown_families_surfaced": 4
+  },
+  "status_by_family": {
+    "KI-001": {
+      "auto_linked": 35,
+      "needs_review": 2
+    },
+    "KI-002": {
+      "auto_linked": 27
+    },
+    "KI-003": {
+      "auto_linked": 35,
+      "needs_review": 1
+    },
+    "KI-004": {
+      "auto_linked": 40,
+      "needs_review": 1
+    },
+    "KI-005": {
+      "auto_linked": 35,
+      "lookalike_KI-007": 1,
+      "needs_review": 1
+    },
+    "KI-006": {
+      "auto_linked": 41,
+      "needs_review": 1
+    },
+    "KI-007": {
+      "auto_linked": 32,
+      "needs_review": 1
+    },
+    "UNK-1": {
+      "lookalike_KI-001": 36,
+      "lookalike_KI-004": 1,
+      "lookalike_KI-007": 5,
+      "needs_review": 42
+    },
+    "UNK-2": {
+      "lookalike_KI-002": 2,
+      "lookalike_KI-007": 4,
+      "needs_review": 6,
+      "unknown": 38
+    },
+    "UNK-3": {
+      "lookalike_KI-004": 13,
+      "needs_review": 13,
+      "unknown": 31
+    },
+    "UNK-4": {
+      "lookalike_KI-007": 1,
+      "needs_review": 1,
+      "unknown": 31
+    }
+  },
+  "status_counts": {
+    "auto_linked": 245,
+    "needs_review": 69,
+    "unknown": 100
+  },
+  "unk1_flagged_as_ki001_share": 0.8571,
+  "unknown_wrongly_auto_linked": 0
+}

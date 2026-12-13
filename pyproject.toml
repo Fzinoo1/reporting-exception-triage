@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reporting-exception-triage"
+version = "0.1.0"
+description = "Triage of synthetic transaction-reporting exceptions against known issues"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Fredrick Ilesanmi" }]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "pydantic>=2.6",
+    "scikit-learn>=1.4",
+]
+
+[project.optional-dependencies]
+llm = ["anthropic"]
+dev = ["pytest>=8", "httpx2", "ruff>=0.5"]
+
+[project.scripts]
+ret = "exception_triage.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+exception_triage = ["sql/*.sql", "sql/issues/*.sql"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
